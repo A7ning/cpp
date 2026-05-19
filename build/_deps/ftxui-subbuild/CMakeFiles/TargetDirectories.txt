@@ -1,0 +1,3 @@
+C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/ftxui-populate.dir
+C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/ALL_BUILD.dir
+C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/ZERO_CHECK.dir

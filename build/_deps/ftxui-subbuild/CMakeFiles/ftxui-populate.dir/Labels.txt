@@ -1,0 +1,14 @@
+# Target labels
+ ftxui-populate
+# Source files and their labels
+C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/ftxui-populate
+C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/a0816b8d4aab1286021f97a969501798/ftxui-populate.rule
+C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/f24810cb79f1fe8f929ea596c1727394/ftxui-populate-complete.rule
+C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/5bd13be85c3af350bcb0fb8ae97e4796/ftxui-populate-build.rule
+C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/5bd13be85c3af350bcb0fb8ae97e4796/ftxui-populate-configure.rule
+C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/5bd13be85c3af350bcb0fb8ae97e4796/ftxui-populate-download.rule
+C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/5bd13be85c3af350bcb0fb8ae97e4796/ftxui-populate-install.rule
+C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/5bd13be85c3af350bcb0fb8ae97e4796/ftxui-populate-mkdir.rule
+C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/5bd13be85c3af350bcb0fb8ae97e4796/ftxui-populate-patch.rule
+C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/5bd13be85c3af350bcb0fb8ae97e4796/ftxui-populate-test.rule
+C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/5bd13be85c3af350bcb0fb8ae97e4796/ftxui-populate-update.rule

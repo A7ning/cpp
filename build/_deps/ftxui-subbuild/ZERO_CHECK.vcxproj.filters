@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\wang'xin'qing\Documents\AIGame\build\_deps\ftxui-subbuild\CMakeFiles\a0816b8d4aab1286021f97a969501798\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{ADFEB125-8EF6-36BE-B4A5-7475A26C6840}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

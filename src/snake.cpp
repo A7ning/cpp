@@ -12,7 +12,7 @@ void SnakeGame::reset() {
     snake.emplace_back(width / 2, height / 2);
     snake.emplace_back(width / 2 - 1, height / 2);
     snake.emplace_back(width / 2 - 2, height / 2);
-    
+
     dir = RIGHT;
     gameOver = false;
     score = 0;
@@ -50,13 +50,15 @@ void SnakeGame::move() {
         case RIGHT: x++; break;
     }
 
+    
     if (x < 0 || x >= width || y < 0 || y >= height) {
         gameOver = true;
         return;
     }
 
-    for (auto& part : snake) {
-        if (part.first == x && part.second == y) {
+    
+    for (size_t i = 0; i < snake.size(); ++i) {
+        if (snake[i].first == x && snake[i].second == y) {
             gameOver = true;
             return;
         }
@@ -64,11 +66,12 @@ void SnakeGame::move() {
 
     snake.insert(snake.begin(), {x, y});
 
+    
     if (x == food.first && y == food.second) {
         score += 10;
         generateFood();
     } else {
-        snake.pop_back();
+        snake.pop_back();  
     }
 }
 

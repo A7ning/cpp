@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/ftxui-populate"
+		},
+		{
+			"file" : "C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/a0816b8d4aab1286021f97a969501798/ftxui-populate.rule"
+		},
+		{
+			"file" : "C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/f24810cb79f1fe8f929ea596c1727394/ftxui-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/5bd13be85c3af350bcb0fb8ae97e4796/ftxui-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/5bd13be85c3af350bcb0fb8ae97e4796/ftxui-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/5bd13be85c3af350bcb0fb8ae97e4796/ftxui-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/5bd13be85c3af350bcb0fb8ae97e4796/ftxui-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/5bd13be85c3af350bcb0fb8ae97e4796/ftxui-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/5bd13be85c3af350bcb0fb8ae97e4796/ftxui-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/5bd13be85c3af350bcb0fb8ae97e4796/ftxui-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/CMakeFiles/5bd13be85c3af350bcb0fb8ae97e4796/ftxui-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"ftxui-populate"
+		],
+		"name" : "ftxui-populate"
+	}
+}

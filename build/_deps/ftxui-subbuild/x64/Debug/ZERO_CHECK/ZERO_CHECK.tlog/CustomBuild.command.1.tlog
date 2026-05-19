@@ -1,0 +1,10 @@
+^C:\USERS\WANG'XIN'QING\DOCUMENTS\AIGAME\BUILD\_DEPS\FTXUI-SUBBUILD\CMAKEFILES\A0816B8D4AAB1286021F97A969501798\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild" "-BC:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/wang'xin'qing/Documents/AIGame/build/_deps/ftxui-subbuild/ftxui-populate.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
